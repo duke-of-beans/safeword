@@ -2,12 +2,12 @@
 
 Status: infra
 Last Updated: 2026-12-23
-Last Recorded: wo-20261223-6213ad85 — SafeWord Android home screen (built in chat)
+Last Recorded: wo-20261223-8ec9ab29 — SafeWord app icon: Android adaptive and themed icon; extension icons match the brand mark
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-23T22:40:53.430Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-23T22:52:58.953Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** safeword (SafeWord, infra)
 
@@ -15,6 +15,7 @@ _Generated 2026-12-23T22:40:53.430Z from the work-order store. Done means verifi
 
 - `wo-20261223-4e3cc9be` **SafeWord native host 2b: extension background glue (connectNative, signed broker calls, status events)** (safeword) — kicked up: "no PR to check; executor said: {"type":"step_start","timestamp":1798064671217,"sessionID":"ses_d5afe8fc5ffeErnzEN0yktBfaP","part":{"id":"prt_2a50189d5001N370ZP…"
 - `wo-20261223-71f824b3` **SafeWord broker: device.pending + number-match approval (engine, tests)** (safeword) — kicked up: "no PR to check; executor said: {"type":"step_start","timestamp":1798064586745,"sessionID":"ses_d5affd20dffevi3ypvj22ninOQ","part":{"id":"prt_2a5003fed001fRZ20r…"
+- `wo-20261223-7fef2d9a` **SafeWord 2FA part B: content-script detection of setup QR/keys and code fields + background glue** (safeword) — kicked up: "no PR to check; executor said: [attempt 1] {"type":"step_start","timestamp":1798064666202,"sessionID":"ses_d5afea074ffebPLWuLTla2UoEp","part":{"id":"prt_2a5017…"
 - `wo-20261223-d9ecae3a` **SafeWord family 3a: migration 014 safeword_events + decideEscalation ladder (pure, tested)** (safeword) — kicked up: "no PR to check; executor said: {"type":"step_start","timestamp":1798063624477,"sessionID":"ses_d5b0e86fbffeQrBirpicwBiDDL","part":{"id":"prt_2a4f191050011aZhwz…"
 - `wo-20261223-e6392739` **SafeWord Android: app skeleton + core plumbing (no screens): keystore device key, broker client, offline cache, AutofillService, Credential Manager provider, TOTP** (safeword) — kicked up: "duke-of-beans/safeword-private#48 clean-context review asks for changes: Approval-notification plumbing is missing; the order explicitly requires it and the PR…"
 
@@ -35,14 +36,12 @@ _Generated 2026-12-23T22:40:53.430Z from the work-order store. Done means verifi
 | `wo-20261213-1469bbbf` | safeword | drafted | Rotate meet-greg-database-url (read into a cloud session) | 2026-12-13 |
 | `wo-20261221-b13c6cfb` | safeword | drafted | Package SafeWord for the T7 recovery suite (install + enroll, no secrets on the drive) | 2026-12-21 |
 | `wo-20261222-69d8728d` | safeword | drafted | Prototype for a pitch: Reuse SafeWord's new managed-profile model for the kids' tablets | 2026-12-22 |
+| `wo-20261223-24c372d6` | safeword | drafted | SafeWord broker: device keys through WebCrypto (hosted runtime refused every device); family events store wired in | 2026-12-23 |
 | `wo-20261223-282b3c87` | safeword | blocked | SafeWord side panel v2: Logins surface + login detail (built in chat) | 2026-12-23 |
 | `wo-20261223-3841c480` | safeword | blocked | SafeWord side panel v2: Keys and agents surface + key detail (built in chat) | 2026-12-23 |
-| `wo-20261223-3d8ace81` | safeword | dispatched | SafeWord 2FA part A: broker ops login.set_totp + login.totp_code (engine, tests) | 2026-12-23 |
 | `wo-20261223-5690aff6` | safeword | blocked | SafeWord extension: capture 2FA setup keys automatically + fill codes (plumbing, no UI) | 2026-12-23 |
 | `wo-20261223-67e52d5e` | safeword | drafted | SafeWord family 3b: broker ops event.report, family.status, family.timeline, family.reenroll + Greg grants | 2026-12-23 |
 | `wo-20261223-7aa7c46b` | safeword | blocked | SafeWord Windows native host for U2 unlock (device enrollment piece 2 of 2) | 2026-12-23 |
-| `wo-20261223-7fef2d9a` | safeword | dispatched | SafeWord 2FA part B: content-script detection of setup QR/keys and code fields + background glue | 2026-12-23 |
-| `wo-20261223-8ec9ab29` | safeword | dispatched | SafeWord app icon: Android adaptive and themed icon; extension icons match the brand mark | 2026-12-23 |
 | `wo-20261223-9da46436` | safeword | drafted | SafeWord 2FA part C: hold a newly shown setup code as pending, promote it only once the site accepts it, keep the old one | 2026-12-23 |
 
 ### Receipts
@@ -55,9 +54,11 @@ None.
 
 ### Recently recorded (last 30 days)
 
-- 2026-12-23 `wo-20261223-34c57910` **SafeWord side panel v2: Family surface (built in chat)** (safeword) — [duke-of-beans/safeword-private#51](https://github.com/duke-of-beans/safeword-private/pull/51), [duke-of-beans/safeword-private#52](https://github.com/duke-of-beans/safeword-private/pull/52) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
+- 2026-12-23 `wo-20261223-3d8ace81` **SafeWord 2FA part A: broker ops login.set_totp + login.totp_code (engine, tests)** (safeword) — [duke-of-beans/safeword-private#55](https://github.com/duke-of-beans/safeword-private/pull/55), [duke-of-beans/safeword-private#58](https://github.com/duke-of-beans/safeword-private/pull/58) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-23 `wo-20261223-6213ad85` **SafeWord Android home screen (built in chat)** (safeword) — [duke-of-beans/safeword-private#56](https://github.com/duke-of-beans/safeword-private/pull/56) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
+- 2026-12-23 `wo-20261223-8ec9ab29` **SafeWord app icon: Android adaptive and themed icon; extension icons match the brand mark** (safeword) — [duke-of-beans/safeword-private#60](https://github.com/duke-of-beans/safeword-private/pull/60) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-23 `wo-20261223-eede1c79` **SafeWord native host 2a: Windows host process, CNG device key, request signing, installer (no extension changes)** (safeword) — [duke-of-beans/safeword-private#53](https://github.com/duke-of-beans/safeword-private/pull/53) · safeword-private#53 merged, checks green
+- 2026-12-23 `wo-20261223-34c57910` **SafeWord side panel v2: Family surface (built in chat)** (safeword) — [duke-of-beans/safeword-private#51](https://github.com/duke-of-beans/safeword-private/pull/51), [duke-of-beans/safeword-private#52](https://github.com/duke-of-beans/safeword-private/pull/52) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-23 `wo-20261223-2492d859` **SafeWord toolbar popup v2 view (built in chat; wiring follows the native host)** (safeword) — [duke-of-beans/safeword-private#44](https://github.com/duke-of-beans/safeword-private/pull/44) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-23 `wo-20261223-b6079f85` **knowledge: per-screen GTIA + design audit rule; re-enroll policy a; Android design locked (2026-12-23)** (safeword) — [duke-of-beans/ops-context#545](https://github.com/duke-of-beans/ops-context/pull/545) · merged, checks green
 - 2026-12-23 `wo-20261223-a47f9d39` **docs: ANDROID_UX v0.1 (Phase 2 design, locked 2026-12-23)** (safeword) — [duke-of-beans/safeword-private#43](https://github.com/duke-of-beans/safeword-private/pull/43) · merged, checks green
@@ -75,5 +76,5 @@ None.
 - 2026-11-26 `wo-20261125-5647289f` **Yokoten: missing spec fix from cloud-lane-scratch** (safeword) — [duke-of-beans/safeword#21](https://github.com/duke-of-beans/safeword/pull/21) · merged, checks green
 - 2026-11-25 `wo-20261122-29bdd833` **Backlog: rotate four keys found in .env backups on GitHub** (safeword) — [duke-of-beans/safeword-private#27](https://github.com/duke-of-beans/safeword-private/pull/27), [duke-of-beans/ops-context#242](https://github.com/duke-of-beans/ops-context/pull/242) · merged, checks green
 
-<!-- work-orders:recorded wo-20261122-29bdd833 wo-20261125-5647289f wo-20261126-f1f26a69 wo-20261130-604e8566 wo-20261208-d2561110 wo-20261208-d3ba4d50 wo-20261212-44ce116e wo-20261212-7d332637 wo-20261221-c91becf6 wo-20261221-d524b4a1 wo-20261221-d82903e5 wo-20261221-f3ff29f9 wo-20261223-2492d859 wo-20261223-34c57910 wo-20261223-6213ad85 wo-20261223-a47f9d39 wo-20261223-b6079f85 wo-20261223-eede1c79 wo-20261223-f1ab564e -->
+<!-- work-orders:recorded wo-20261122-29bdd833 wo-20261125-5647289f wo-20261126-f1f26a69 wo-20261130-604e8566 wo-20261208-d2561110 wo-20261208-d3ba4d50 wo-20261212-44ce116e wo-20261212-7d332637 wo-20261221-c91becf6 wo-20261221-d524b4a1 wo-20261221-d82903e5 wo-20261221-f3ff29f9 wo-20261223-2492d859 wo-20261223-34c57910 wo-20261223-3d8ace81 wo-20261223-6213ad85 wo-20261223-8ec9ab29 wo-20261223-a47f9d39 wo-20261223-b6079f85 wo-20261223-eede1c79 wo-20261223-f1ab564e -->
 <!-- work-orders:end -->
