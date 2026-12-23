@@ -2,12 +2,12 @@
 
 Status: infra
 Last Updated: 2026-12-23
-Last Recorded: wo-20261223-24c372d6 — SafeWord broker: device keys through WebCrypto (hosted runtime refused every device); family events store wired in
+Last Recorded: wo-20261223-d749e20b — Extension runs on the live vault: popup, Logins panel, fill, codes, save after a good sign-in
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-23T23:15:53.789Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-23T23:56:53.553Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** safeword (SafeWord, infra)
 
@@ -38,7 +38,7 @@ _Generated 2026-12-23T23:15:53.789Z from the work-order store. Done means verifi
 | `wo-20261223-3841c480` | safeword | blocked | SafeWord side panel v2: Keys and agents surface + key detail (built in chat) | 2026-12-23 |
 | `wo-20261223-5690aff6` | safeword | blocked | SafeWord extension: capture 2FA setup keys automatically + fill codes (plumbing, no UI) | 2026-12-23 |
 | `wo-20261223-67e52d5e` | safeword | drafted | SafeWord family 3b: broker ops event.report, family.status, family.timeline, family.reenroll + Greg grants | 2026-12-23 |
-| `wo-20261223-71f824b3` | safeword | dispatched | SafeWord broker: device.pending + number-match approval (engine, tests) | 2026-12-23 |
+| `wo-20261223-71f824b3` | safeword | blocked | SafeWord broker: device.pending + number-match approval (engine, tests) | 2026-12-23 |
 | `wo-20261223-7aa7c46b` | safeword | blocked | SafeWord Windows native host for U2 unlock (device enrollment piece 2 of 2) | 2026-12-23 |
 | `wo-20261223-7fef2d9a` | safeword | blocked | SafeWord 2FA part B: content-script detection of setup QR/keys and code fields + background glue | 2026-12-23 |
 | `wo-20261223-8d5f4c5d` | safeword | dispatched | Approved devices can fetch passwords and codes; approval window opens on G7 | 2026-12-23 |
@@ -54,8 +54,9 @@ None.
 
 ### Recently recorded (last 30 days)
 
-- 2026-12-23 `wo-20261223-24c372d6` **SafeWord broker: device keys through WebCrypto (hosted runtime refused every device); family events store wired in** (safeword) — [duke-of-beans/safeword-private#62](https://github.com/duke-of-beans/safeword-private/pull/62) · merged, checks green
+- 2026-12-23 `wo-20261223-d749e20b` **Extension runs on the live vault: popup, Logins panel, fill, codes, save after a good sign-in** (safeword) — [duke-of-beans/safeword-private#67](https://github.com/duke-of-beans/safeword-private/pull/67), [duke-of-beans/safeword-private#68](https://github.com/duke-of-beans/safeword-private/pull/68) · merged, checks green
 - 2026-12-23 `wo-20261223-d112eb8d` **SafeWord first run: phone setup screen + SW-RECOVERY approval on the PC (built in chat)** (safeword) — [duke-of-beans/safeword-private#63](https://github.com/duke-of-beans/safeword-private/pull/63) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
+- 2026-12-23 `wo-20261223-24c372d6` **SafeWord broker: device keys through WebCrypto (hosted runtime refused every device); family events store wired in** (safeword) — [duke-of-beans/safeword-private#62](https://github.com/duke-of-beans/safeword-private/pull/62) · merged, checks green
 - 2026-12-23 `wo-20261223-8ec9ab29` **SafeWord app icon: Android adaptive and themed icon; extension icons match the brand mark** (safeword) — [duke-of-beans/safeword-private#60](https://github.com/duke-of-beans/safeword-private/pull/60) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-23 `wo-20261223-3d8ace81` **SafeWord 2FA part A: broker ops login.set_totp + login.totp_code (engine, tests)** (safeword) — [duke-of-beans/safeword-private#55](https://github.com/duke-of-beans/safeword-private/pull/55), [duke-of-beans/safeword-private#58](https://github.com/duke-of-beans/safeword-private/pull/58) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-23 `wo-20261223-6213ad85` **SafeWord Android home screen (built in chat)** (safeword) — [duke-of-beans/safeword-private#56](https://github.com/duke-of-beans/safeword-private/pull/56) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
@@ -78,5 +79,5 @@ None.
 - 2026-11-26 `wo-20261125-5647289f` **Yokoten: missing spec fix from cloud-lane-scratch** (safeword) — [duke-of-beans/safeword#21](https://github.com/duke-of-beans/safeword/pull/21) · merged, checks green
 - 2026-11-25 `wo-20261122-29bdd833` **Backlog: rotate four keys found in .env backups on GitHub** (safeword) — [duke-of-beans/safeword-private#27](https://github.com/duke-of-beans/safeword-private/pull/27), [duke-of-beans/ops-context#242](https://github.com/duke-of-beans/ops-context/pull/242) · merged, checks green
 
-<!-- work-orders:recorded wo-20261122-29bdd833 wo-20261125-5647289f wo-20261126-f1f26a69 wo-20261130-604e8566 wo-20261208-d2561110 wo-20261208-d3ba4d50 wo-20261212-44ce116e wo-20261212-7d332637 wo-20261221-c91becf6 wo-20261221-d524b4a1 wo-20261221-d82903e5 wo-20261221-f3ff29f9 wo-20261223-2492d859 wo-20261223-24c372d6 wo-20261223-34c57910 wo-20261223-3d8ace81 wo-20261223-6213ad85 wo-20261223-8ec9ab29 wo-20261223-a47f9d39 wo-20261223-b6079f85 wo-20261223-d112eb8d wo-20261223-eede1c79 wo-20261223-f1ab564e -->
+<!-- work-orders:recorded wo-20261122-29bdd833 wo-20261125-5647289f wo-20261126-f1f26a69 wo-20261130-604e8566 wo-20261208-d2561110 wo-20261208-d3ba4d50 wo-20261212-44ce116e wo-20261212-7d332637 wo-20261221-c91becf6 wo-20261221-d524b4a1 wo-20261221-d82903e5 wo-20261221-f3ff29f9 wo-20261223-2492d859 wo-20261223-24c372d6 wo-20261223-34c57910 wo-20261223-3d8ace81 wo-20261223-6213ad85 wo-20261223-8ec9ab29 wo-20261223-a47f9d39 wo-20261223-b6079f85 wo-20261223-d112eb8d wo-20261223-d749e20b wo-20261223-eede1c79 wo-20261223-f1ab564e -->
 <!-- work-orders:end -->
