@@ -2,12 +2,12 @@
 
 Status: infra
 Last Updated: 2026-12-23
-Last Recorded: wo-20261223-b6079f85 — knowledge: per-screen GTIA + design audit rule; re-enroll policy a; Android design locked (2026-12-23)
+Last Recorded: wo-20261223-2492d859 — SafeWord toolbar popup v2 view (built in chat; wiring follows the native host)
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-23T21:21:29.222Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-23T22:03:29.131Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** safeword (SafeWord, infra)
 
@@ -30,11 +30,14 @@ Nothing.
 | `wo-20261210-8ede5c71` | safeword | drafted | Make the rotation backlog run itself: playbooks for the 49 waiting keys | 2026-12-10 |
 | `wo-20261212-39b1a6a9` | safeword | dispatched | Move every plaintext credential reader off credentials.value, then apply migration 009 | 2026-12-12 |
 | `wo-20261213-1469bbbf` | safeword | drafted | Rotate meet-greg-database-url (read into a cloud session) | 2026-12-13 |
-| `wo-20261221-6c2d9e31` | safeword | drafted | SafeWord family events, escalation ladder, family.* broker ops for Greg (family plumbing 3 of 3) | 2026-12-21 |
+| `wo-20261221-6c2d9e31` | safeword | dispatched | SafeWord family events, escalation ladder, family.* broker ops for Greg (family plumbing 3 of 3) | 2026-12-23 |
 | `wo-20261221-b13c6cfb` | safeword | drafted | Package SafeWord for the T7 recovery suite (install + enroll, no secrets on the drive) | 2026-12-21 |
 | `wo-20261222-69d8728d` | safeword | drafted | Prototype for a pitch: Reuse SafeWord's new managed-profile model for the kids' tablets | 2026-12-22 |
-| `wo-20261223-7aa7c46b` | safeword | drafted | SafeWord Windows native host for U2 unlock (device enrollment piece 2 of 2) | 2026-12-23 |
-| `wo-20261223-e6392739` | safeword | drafted | SafeWord Android: app skeleton + core plumbing (no screens): keystore device key, broker client, offline cache, AutofillService, Credential Manager provider, TOTP | 2026-12-23 |
+| `wo-20261223-282b3c87` | safeword | dispatched | SafeWord side panel v2: Logins surface + login detail (built in chat) | 2026-12-23 |
+| `wo-20261223-3841c480` | safeword | dispatched | SafeWord side panel v2: Keys and agents surface + key detail (built in chat) | 2026-12-23 |
+| `wo-20261223-5690aff6` | safeword | dispatched | SafeWord extension: capture 2FA setup keys automatically + fill codes (plumbing, no UI) | 2026-12-23 |
+| `wo-20261223-7aa7c46b` | safeword | dispatched | SafeWord Windows native host for U2 unlock (device enrollment piece 2 of 2) | 2026-12-23 |
+| `wo-20261223-e6392739` | safeword | dispatched | SafeWord Android: app skeleton + core plumbing (no screens): keystore device key, broker client, offline cache, AutofillService, Credential Manager provider, TOTP | 2026-12-23 |
 
 ### Receipts
 
@@ -46,9 +49,10 @@ None.
 
 ### Recently recorded (last 30 days)
 
-- 2026-12-23 `wo-20261221-d82903e5` **SafeWord device enrollment + Windows native host for never-asks unlock (U2) and first-run approval** (safeword) — [duke-of-beans/safeword-private#42](https://github.com/duke-of-beans/safeword-private/pull/42) · merged, checks green
-- 2026-12-23 `wo-20261223-a47f9d39` **docs: ANDROID_UX v0.1 (Phase 2 design, locked 2026-12-23)** (safeword) — [duke-of-beans/safeword-private#43](https://github.com/duke-of-beans/safeword-private/pull/43) · merged, checks green
+- 2026-12-23 `wo-20261223-2492d859` **SafeWord toolbar popup v2 view (built in chat; wiring follows the native host)** (safeword) — [duke-of-beans/safeword-private#44](https://github.com/duke-of-beans/safeword-private/pull/44) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-23 `wo-20261223-b6079f85` **knowledge: per-screen GTIA + design audit rule; re-enroll policy a; Android design locked (2026-12-23)** (safeword) — [duke-of-beans/ops-context#545](https://github.com/duke-of-beans/ops-context/pull/545) · merged, checks green
+- 2026-12-23 `wo-20261223-a47f9d39` **docs: ANDROID_UX v0.1 (Phase 2 design, locked 2026-12-23)** (safeword) — [duke-of-beans/safeword-private#43](https://github.com/duke-of-beans/safeword-private/pull/43) · merged, checks green
+- 2026-12-23 `wo-20261221-d82903e5` **SafeWord device enrollment + Windows native host for never-asks unlock (U2) and first-run approval** (safeword) — [duke-of-beans/safeword-private#42](https://github.com/duke-of-beans/safeword-private/pull/42) · merged, checks green
 - 2026-12-23 `wo-20261223-f1ab564e` **knowledge + roadmap: SafeWord replaces 1Password entirely, phone first (2026-12-23)** (safeword) — [duke-of-beans/ops-context#544](https://github.com/duke-of-beans/ops-context/pull/544), [duke-of-beans/safeword-private#41](https://github.com/duke-of-beans/safeword-private/pull/41) · merged, checks green
 - 2026-12-21 `wo-20261221-f3ff29f9` **docs: HUMAN_LOGINS_UX v0.3 + GTIA for the extension (design session 2026-12-21)** (safeword) — [duke-of-beans/safeword-private#38](https://github.com/duke-of-beans/safeword-private/pull/38), [duke-of-beans/safeword-private#39](https://github.com/duke-of-beans/safeword-private/pull/39) · merged, checks green
 - 2026-12-21 `wo-20261221-d524b4a1` **SafeWord save self-verify: login versions, signin_result, undo, attention feed (family plumbing 2 of 3)** (safeword) — [duke-of-beans/safeword-private#40](https://github.com/duke-of-beans/safeword-private/pull/40) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
@@ -62,5 +66,5 @@ None.
 - 2026-11-26 `wo-20261125-5647289f` **Yokoten: missing spec fix from cloud-lane-scratch** (safeword) — [duke-of-beans/safeword#21](https://github.com/duke-of-beans/safeword/pull/21) · merged, checks green
 - 2026-11-25 `wo-20261122-29bdd833` **Backlog: rotate four keys found in .env backups on GitHub** (safeword) — [duke-of-beans/safeword-private#27](https://github.com/duke-of-beans/safeword-private/pull/27), [duke-of-beans/ops-context#242](https://github.com/duke-of-beans/ops-context/pull/242) · merged, checks green
 
-<!-- work-orders:recorded wo-20261122-29bdd833 wo-20261125-5647289f wo-20261126-f1f26a69 wo-20261130-604e8566 wo-20261208-d2561110 wo-20261208-d3ba4d50 wo-20261212-44ce116e wo-20261212-7d332637 wo-20261221-c91becf6 wo-20261221-d524b4a1 wo-20261221-d82903e5 wo-20261221-f3ff29f9 wo-20261223-a47f9d39 wo-20261223-b6079f85 wo-20261223-f1ab564e -->
+<!-- work-orders:recorded wo-20261122-29bdd833 wo-20261125-5647289f wo-20261126-f1f26a69 wo-20261130-604e8566 wo-20261208-d2561110 wo-20261208-d3ba4d50 wo-20261212-44ce116e wo-20261212-7d332637 wo-20261221-c91becf6 wo-20261221-d524b4a1 wo-20261221-d82903e5 wo-20261221-f3ff29f9 wo-20261223-2492d859 wo-20261223-a47f9d39 wo-20261223-b6079f85 wo-20261223-f1ab564e -->
 <!-- work-orders:end -->
