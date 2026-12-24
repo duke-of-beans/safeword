@@ -2,12 +2,12 @@
 
 Status: infra
 Last Updated: 2026-12-24
-Last Recorded: wo-20261224-87da5a2e — Keys and agents on live data (server answers, panel wiring; not mounted)
+Last Recorded: wo-20261224-b859c3cb — Side panel: Logins and Keys in one slim switcher, edit a login, delete with 30 days to get it back
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-24T00:59:05.585Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-24T01:04:32.618Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** safeword (SafeWord, infra)
 
@@ -45,7 +45,6 @@ _Generated 2026-12-24T00:59:05.585Z from the work-order store. Done means verifi
 | `wo-20261223-9da46436` | safeword | drafted | SafeWord 2FA part C: hold a newly shown setup code as pending, promote it only once the site accepts it, keep the old one | 2026-12-23 |
 | `wo-20261223-b310449d` | safeword | dispatched | SafeWord device key must survive Windows password trouble (machine key store) | 2026-12-24 |
 | `wo-20261224-23b98efb` | safeword | dispatched | SafeWord on G7: fast first open, and adding a website to a login | 2026-12-24 |
-| `wo-20261224-b859c3cb` | safeword | dispatched | Side panel: Logins and Keys in one slim switcher, edit a login, delete with 30 days to get it back | 2026-12-24 |
 
 ### Receipts
 
@@ -58,6 +57,7 @@ None.
 ### Recently recorded (last 30 days)
 
 - 2026-12-24 `wo-20261224-87da5a2e` **Keys and agents on live data (server answers, panel wiring; not mounted)** (safeword) — [duke-of-beans/safeword-private#72](https://github.com/duke-of-beans/safeword-private/pull/72) · merged, checks green
+- 2026-12-24 `wo-20261224-b859c3cb` **Side panel: Logins and Keys in one slim switcher, edit a login, delete with 30 days to get it back** (safeword) — [duke-of-beans/safeword-private#73](https://github.com/duke-of-beans/safeword-private/pull/73) · merged, checks green
 - 2026-12-24 `wo-20261224-a4d99d16` **Phone: a device asking to join must always be visible** (safeword) — [duke-of-beans/safeword-private#70](https://github.com/duke-of-beans/safeword-private/pull/70) · merged, checks green
 - 2026-12-24 `wo-20261223-d749e20b` **Extension runs on the live vault: popup, Logins panel, fill, codes, save after a good sign-in** (safeword) — [duke-of-beans/safeword-private#67](https://github.com/duke-of-beans/safeword-private/pull/67), [duke-of-beans/safeword-private#68](https://github.com/duke-of-beans/safeword-private/pull/68) · merged, checks green
 - 2026-12-23 `wo-20261223-d112eb8d` **SafeWord first run: phone setup screen + SW-RECOVERY approval on the PC (built in chat)** (safeword) — [duke-of-beans/safeword-private#63](https://github.com/duke-of-beans/safeword-private/pull/63) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
@@ -84,5 +84,5 @@ None.
 - 2026-11-26 `wo-20261125-5647289f` **Yokoten: missing spec fix from cloud-lane-scratch** (safeword) — [duke-of-beans/safeword#21](https://github.com/duke-of-beans/safeword/pull/21) · merged, checks green
 - 2026-11-25 `wo-20261122-29bdd833` **Backlog: rotate four keys found in .env backups on GitHub** (safeword) — [duke-of-beans/safeword-private#27](https://github.com/duke-of-beans/safeword-private/pull/27), [duke-of-beans/ops-context#242](https://github.com/duke-of-beans/ops-context/pull/242) · merged, checks green
 
-<!-- work-orders:recorded wo-20261122-29bdd833 wo-20261125-5647289f wo-20261126-f1f26a69 wo-20261130-604e8566 wo-20261208-d2561110 wo-20261208-d3ba4d50 wo-20261212-44ce116e wo-20261212-7d332637 wo-20261221-c91becf6 wo-20261221-d524b4a1 wo-20261221-d82903e5 wo-20261221-f3ff29f9 wo-20261223-2492d859 wo-20261223-24c372d6 wo-20261223-34c57910 wo-20261223-3d8ace81 wo-20261223-6213ad85 wo-20261223-8ec9ab29 wo-20261223-a47f9d39 wo-20261223-b6079f85 wo-20261223-d112eb8d wo-20261223-d749e20b wo-20261223-eede1c79 wo-20261223-f1ab564e wo-20261224-87da5a2e wo-20261224-a4d99d16 -->
+<!-- work-orders:recorded wo-20261122-29bdd833 wo-20261125-5647289f wo-20261126-f1f26a69 wo-20261130-604e8566 wo-20261208-d2561110 wo-20261208-d3ba4d50 wo-20261212-44ce116e wo-20261212-7d332637 wo-20261221-c91becf6 wo-20261221-d524b4a1 wo-20261221-d82903e5 wo-20261221-f3ff29f9 wo-20261223-2492d859 wo-20261223-24c372d6 wo-20261223-34c57910 wo-20261223-3d8ace81 wo-20261223-6213ad85 wo-20261223-8ec9ab29 wo-20261223-a47f9d39 wo-20261223-b6079f85 wo-20261223-d112eb8d wo-20261223-d749e20b wo-20261223-eede1c79 wo-20261223-f1ab564e wo-20261224-87da5a2e wo-20261224-a4d99d16 wo-20261224-b859c3cb -->
 <!-- work-orders:end -->
