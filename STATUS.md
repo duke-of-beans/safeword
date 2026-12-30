@@ -1,21 +1,24 @@
 # SafeWord — STATUS
 
 Status: infra
-Last Updated: 2026-12-24
-Last Recorded: wo-20261224-57f4a6a0 — Side panel: counts that add up, business logins, every key reachable
+Last Updated: 2026-12-30
+Last Recorded: wo-20261230-11011111 — Record that David lives with his dad
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-24T02:18:23.717Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-30T05:01:56.991Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** safeword (SafeWord, infra)
 
 ### Waiting on David
 
 - `wo-20261223-4e3cc9be` **SafeWord native host 2b: extension background glue (connectNative, signed broker calls, status events)** (safeword) — kicked up: "duke-of-beans/safeword-private#65 clean-context review asks for changes: The PR adds content-script TOTP detection (src/content/totp-detect.ts) and shared otpa…"
+- `wo-20261223-8d5f4c5d` **Approved devices can fetch passwords and codes; approval window opens on G7** (safeword) — kicked up: "deployed, not in use for 48h: no real use of organ:safeword-broker since it shipped. Is it used, or does it still need wiring?"
+- `wo-20261223-b310449d` **SafeWord device key must survive Windows password trouble (machine key store)** (safeword) — kicked up: "deployed, not in use for 48h: no real use of organ:safeword-extension since it shipped. Is it used, or does it still need wiring?"
 - `wo-20261223-d9ecae3a` **SafeWord family 3a: migration 014 safeword_events + decideEscalation ladder (pure, tested)** (safeword) — kicked up: "no PR to check; executor said: {"type":"step_start","timestamp":1798063624477,"sessionID":"ses_d5b0e86fbffeQrBirpicwBiDDL","part":{"id":"prt_2a4f191050011aZhwz…"
 - `wo-20261223-e6392739` **SafeWord Android: app skeleton + core plumbing (no screens): keystore device key, broker client, offline cache, AutofillService, Credential Manager provider, TOTP** (safeword) — kicked up: "duke-of-beans/safeword-private#48 clean-context review asks for changes: Approval-notification plumbing is missing; the order explicitly requires it and the PR…"
+- `wo-20261224-23b98efb` **SafeWord on G7: fast first open, and adding a website to a login** (safeword) — kicked up: "deployed, not in use for 48h: no real use of organ:safeword-extension, organ:safeword-broker since it shipped. Is it used, or does it still need wiring?"
 
 ### In flight
 
@@ -41,10 +44,7 @@ _Generated 2026-12-24T02:18:23.717Z from the work-order store. Done means verifi
 | `wo-20261223-71f824b3` | safeword | blocked | SafeWord broker: device.pending + number-match approval (engine, tests) | 2026-12-23 |
 | `wo-20261223-7aa7c46b` | safeword | blocked | SafeWord Windows native host for U2 unlock (device enrollment piece 2 of 2) | 2026-12-23 |
 | `wo-20261223-7fef2d9a` | safeword | blocked | SafeWord 2FA part B: content-script detection of setup QR/keys and code fields + background glue | 2026-12-23 |
-| `wo-20261223-8d5f4c5d` | safeword | dispatched | Approved devices can fetch passwords and codes; approval window opens on G7 | 2026-12-23 |
 | `wo-20261223-9da46436` | safeword | drafted | SafeWord 2FA part C: hold a newly shown setup code as pending, promote it only once the site accepts it, keep the old one | 2026-12-23 |
-| `wo-20261223-b310449d` | safeword | dispatched | SafeWord device key must survive Windows password trouble (machine key store) | 2026-12-24 |
-| `wo-20261224-23b98efb` | safeword | dispatched | SafeWord on G7: fast first open, and adding a website to a login | 2026-12-24 |
 
 ### Receipts
 
@@ -56,9 +56,12 @@ None.
 
 ### Recently recorded (last 30 days)
 
-- 2026-12-24 `wo-20261224-465a5281` **Record this evening's SafeWord decisions in ops-context** (safeword) — [duke-of-beans/ops-context#551](https://github.com/duke-of-beans/ops-context/pull/551) · merged, checks green
+- 2026-12-30 `wo-20261230-11011111` **Record that David lives with his dad** (safeword) — [duke-of-beans/ops-context#639](https://github.com/duke-of-beans/ops-context/pull/639) · merged, checks green
+- 2026-12-30 `wo-20261230-2b59db57` **Dad's PC can join SafeWord: his profile, David's phone approval, installer for a standard user, Edge import** (safeword) — [duke-of-beans/safeword-private#76](https://github.com/duke-of-beans/safeword-private/pull/76) · merged, checks green
+- 2026-12-30 `wo-20261230-fcb55294` **Record the Dad's PC state in ops-context** (safeword) — [duke-of-beans/ops-context#638](https://github.com/duke-of-beans/ops-context/pull/638) · merged, checks green
 - 2026-12-24 `wo-20261224-57f4a6a0` **Side panel: counts that add up, business logins, every key reachable** (safeword) — [duke-of-beans/safeword-private#75](https://github.com/duke-of-beans/safeword-private/pull/75) · merged, checks green
 - 2026-12-24 `wo-20261224-fa93b7e0` **Approving a device clears its own earlier requests** (safeword) — [duke-of-beans/safeword-private#74](https://github.com/duke-of-beans/safeword-private/pull/74) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
+- 2026-12-24 `wo-20261224-465a5281` **Record this evening's SafeWord decisions in ops-context** (safeword) — [duke-of-beans/ops-context#551](https://github.com/duke-of-beans/ops-context/pull/551) · merged, checks green
 - 2026-12-24 `wo-20261224-b859c3cb` **Side panel: Logins and Keys in one slim switcher, edit a login, delete with 30 days to get it back** (safeword) — [duke-of-beans/safeword-private#73](https://github.com/duke-of-beans/safeword-private/pull/73) · merged, checks green
 - 2026-12-24 `wo-20261224-87da5a2e` **Keys and agents on live data (server answers, panel wiring; not mounted)** (safeword) — [duke-of-beans/safeword-private#72](https://github.com/duke-of-beans/safeword-private/pull/72) · merged, checks green
 - 2026-12-24 `wo-20261224-a4d99d16` **Phone: a device asking to join must always be visible** (safeword) — [duke-of-beans/safeword-private#70](https://github.com/duke-of-beans/safeword-private/pull/70) · merged, checks green
@@ -83,9 +86,6 @@ None.
 - 2026-12-12 `wo-20261208-d2561110` **Encrypt SafeWord values at rest (P6b), before human logins move in** (safeword) — [duke-of-beans/safeword-private#31](https://github.com/duke-of-beans/safeword-private/pull/31), [duke-of-beans/safeword-private#34](https://github.com/duke-of-beans/safeword-private/pull/34) · merged, checks green
 - 2026-12-12 `wo-20261208-d3ba4d50` **Record David's pre-authorization: Greg + SafeWord run credentials automatically** (safeword) — [duke-of-beans/ops-context#405](https://github.com/duke-of-beans/ops-context/pull/405) · merged, checks green
 - 2026-11-30 `wo-20261130-604e8566` **Greg manages SafeWord: rotation schedule, steward, backlog** (safeword) — [duke-of-beans/gregore-private#1267](https://github.com/duke-of-beans/gregore-private/pull/1267), [duke-of-beans/safeword-private#30](https://github.com/duke-of-beans/safeword-private/pull/30), [duke-of-beans/ops-context#294](https://github.com/duke-of-beans/ops-context/pull/294), [duke-of-beans/gregore-private#1275](https://github.com/duke-of-beans/gregore-private/pull/1275) · merged, checks green, deployed
-- 2026-11-26 `wo-20261126-f1f26a69` **Machine identity: per-principal signing keys for the broker, seed keys, switch Sentinel first** (safeword) — [duke-of-beans/safeword-private#29](https://github.com/duke-of-beans/safeword-private/pull/29) · merged, checks green
-- 2026-11-26 `wo-20261125-5647289f` **Yokoten: missing spec fix from cloud-lane-scratch** (safeword) — [duke-of-beans/safeword#21](https://github.com/duke-of-beans/safeword/pull/21) · merged, checks green
-- 2026-11-25 `wo-20261122-29bdd833` **Backlog: rotate four keys found in .env backups on GitHub** (safeword) — [duke-of-beans/safeword-private#27](https://github.com/duke-of-beans/safeword-private/pull/27), [duke-of-beans/ops-context#242](https://github.com/duke-of-beans/ops-context/pull/242) · merged, checks green
 
-<!-- work-orders:recorded wo-20261122-29bdd833 wo-20261125-5647289f wo-20261126-f1f26a69 wo-20261130-604e8566 wo-20261208-d2561110 wo-20261208-d3ba4d50 wo-20261212-44ce116e wo-20261212-7d332637 wo-20261221-c91becf6 wo-20261221-d524b4a1 wo-20261221-d82903e5 wo-20261221-f3ff29f9 wo-20261223-2492d859 wo-20261223-24c372d6 wo-20261223-34c57910 wo-20261223-3d8ace81 wo-20261223-6213ad85 wo-20261223-8ec9ab29 wo-20261223-a47f9d39 wo-20261223-b6079f85 wo-20261223-d112eb8d wo-20261223-d749e20b wo-20261223-eede1c79 wo-20261223-f1ab564e wo-20261224-465a5281 wo-20261224-57f4a6a0 wo-20261224-87da5a2e wo-20261224-a4d99d16 wo-20261224-b859c3cb wo-20261224-fa93b7e0 -->
+<!-- work-orders:recorded wo-20261130-604e8566 wo-20261208-d2561110 wo-20261208-d3ba4d50 wo-20261212-44ce116e wo-20261212-7d332637 wo-20261221-c91becf6 wo-20261221-d524b4a1 wo-20261221-d82903e5 wo-20261221-f3ff29f9 wo-20261223-2492d859 wo-20261223-24c372d6 wo-20261223-34c57910 wo-20261223-3d8ace81 wo-20261223-6213ad85 wo-20261223-8ec9ab29 wo-20261223-a47f9d39 wo-20261223-b6079f85 wo-20261223-d112eb8d wo-20261223-d749e20b wo-20261223-eede1c79 wo-20261223-f1ab564e wo-20261224-465a5281 wo-20261224-57f4a6a0 wo-20261224-87da5a2e wo-20261224-a4d99d16 wo-20261224-b859c3cb wo-20261224-fa93b7e0 wo-20261230-11011111 wo-20261230-2b59db57 wo-20261230-fcb55294 -->
 <!-- work-orders:end -->
