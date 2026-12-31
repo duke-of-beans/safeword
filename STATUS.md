@@ -1,13 +1,13 @@
 # SafeWord — STATUS
 
 Status: infra
-Last Updated: 2026-12-30
-Last Recorded: wo-20261230-ad0d5143 — SafeWord on phones: Dad's managed phone, and David's additions
+Last Updated: 2026-12-31
+Last Recorded: wo-20261231-117bed10 — Fill sign-ins with no click
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-30T07:31:09.390Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-31T21:55:46.080Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** safeword (SafeWord, infra)
 
@@ -44,6 +44,7 @@ _Generated 2026-12-30T07:31:09.390Z from the work-order store. Done means verifi
 | `wo-20261223-71f824b3` | safeword | blocked | SafeWord broker: device.pending + number-match approval (engine, tests) | 2026-12-23 |
 | `wo-20261223-7aa7c46b` | safeword | blocked | SafeWord Windows native host for U2 unlock (device enrollment piece 2 of 2) | 2026-12-23 |
 | `wo-20261223-7fef2d9a` | safeword | blocked | SafeWord 2FA part B: content-script detection of setup QR/keys and code fields + background glue | 2026-12-23 |
+| `wo-20261230-4d16e760` | safeword | drafted | Greg did: Plant decoy keys in SafeWord that shout in your morning brief | 2026-12-30 |
 
 ### Receipts
 
@@ -55,6 +56,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-31 `wo-20261231-117bed10` **Fill sign-ins with no click** (safeword) — [duke-of-beans/safeword-private#85](https://github.com/duke-of-beans/safeword-private/pull/85) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-30 `wo-20261230-ad0d5143` **SafeWord on phones: Dad's managed phone, and David's additions** (safeword) — [duke-of-beans/safeword-private#82](https://github.com/duke-of-beans/safeword-private/pull/82), [duke-of-beans/ops-context#646](https://github.com/duke-of-beans/ops-context/pull/646), [duke-of-beans/safeword-private#83](https://github.com/duke-of-beans/safeword-private/pull/83), [duke-of-beans/safeword-private#84](https://github.com/duke-of-beans/safeword-private/pull/84) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-30 `wo-20261230-8af44b24` **SafeWord: write down which keys Greg and Claude really use** (safeword) — [duke-of-beans/safeword-private#81](https://github.com/duke-of-beans/safeword-private/pull/81), [duke-of-beans/gregore-private#1778](https://github.com/duke-of-beans/gregore-private/pull/1778) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-30 `wo-20261230-325b1d96` **SafeWord: replace a key from the panel, place by place** (safeword) — [duke-of-beans/safeword-private#79](https://github.com/duke-of-beans/safeword-private/pull/79), [duke-of-beans/ops-context#645](https://github.com/duke-of-beans/ops-context/pull/645), [duke-of-beans/safeword-private#80](https://github.com/duke-of-beans/safeword-private/pull/80) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
@@ -89,7 +91,6 @@ None.
 - 2026-12-12 `wo-20261212-7d332637` **knowledge: SafeWord replaces 1Password for David and Dad; design decisions 2026-12-11** (safeword) — [duke-of-beans/ops-context#431](https://github.com/duke-of-beans/ops-context/pull/431) · merged, checks green
 - 2026-12-12 `wo-20261208-d2561110` **Encrypt SafeWord values at rest (P6b), before human logins move in** (safeword) — [duke-of-beans/safeword-private#31](https://github.com/duke-of-beans/safeword-private/pull/31), [duke-of-beans/safeword-private#34](https://github.com/duke-of-beans/safeword-private/pull/34) · merged, checks green
 - 2026-12-12 `wo-20261208-d3ba4d50` **Record David's pre-authorization: Greg + SafeWord run credentials automatically** (safeword) — [duke-of-beans/ops-context#405](https://github.com/duke-of-beans/ops-context/pull/405) · merged, checks green
-- 2026-11-30 `wo-20261130-604e8566` **Greg manages SafeWord: rotation schedule, steward, backlog** (safeword) — [duke-of-beans/gregore-private#1267](https://github.com/duke-of-beans/gregore-private/pull/1267), [duke-of-beans/safeword-private#30](https://github.com/duke-of-beans/safeword-private/pull/30), [duke-of-beans/ops-context#294](https://github.com/duke-of-beans/ops-context/pull/294), [duke-of-beans/gregore-private#1275](https://github.com/duke-of-beans/gregore-private/pull/1275) · merged, checks green, deployed
 
-<!-- work-orders:recorded wo-20261130-604e8566 wo-20261208-d2561110 wo-20261208-d3ba4d50 wo-20261212-44ce116e wo-20261212-7d332637 wo-20261221-c91becf6 wo-20261221-d524b4a1 wo-20261221-d82903e5 wo-20261221-f3ff29f9 wo-20261223-2492d859 wo-20261223-24c372d6 wo-20261223-34c57910 wo-20261223-3d8ace81 wo-20261223-6213ad85 wo-20261223-8ec9ab29 wo-20261223-a47f9d39 wo-20261223-b6079f85 wo-20261223-d112eb8d wo-20261223-d749e20b wo-20261223-eede1c79 wo-20261223-f1ab564e wo-20261224-465a5281 wo-20261224-57f4a6a0 wo-20261224-87da5a2e wo-20261224-a4d99d16 wo-20261224-b859c3cb wo-20261224-fa93b7e0 wo-20261230-11011111 wo-20261230-2b59db57 wo-20261230-317cbad3 wo-20261230-325b1d96 wo-20261230-4b834db3 wo-20261230-8af44b24 wo-20261230-ad0d5143 wo-20261230-fcb55294 -->
+<!-- work-orders:recorded wo-20261208-d2561110 wo-20261208-d3ba4d50 wo-20261212-44ce116e wo-20261212-7d332637 wo-20261221-c91becf6 wo-20261221-d524b4a1 wo-20261221-d82903e5 wo-20261221-f3ff29f9 wo-20261223-2492d859 wo-20261223-24c372d6 wo-20261223-34c57910 wo-20261223-3d8ace81 wo-20261223-6213ad85 wo-20261223-8ec9ab29 wo-20261223-a47f9d39 wo-20261223-b6079f85 wo-20261223-d112eb8d wo-20261223-d749e20b wo-20261223-eede1c79 wo-20261223-f1ab564e wo-20261224-465a5281 wo-20261224-57f4a6a0 wo-20261224-87da5a2e wo-20261224-a4d99d16 wo-20261224-b859c3cb wo-20261224-fa93b7e0 wo-20261230-11011111 wo-20261230-2b59db57 wo-20261230-317cbad3 wo-20261230-325b1d96 wo-20261230-4b834db3 wo-20261230-8af44b24 wo-20261230-ad0d5143 wo-20261230-fcb55294 wo-20261231-117bed10 -->
 <!-- work-orders:end -->
