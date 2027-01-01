@@ -1,13 +1,13 @@
 # SafeWord — STATUS
 
 Status: infra
-Last Updated: 2026-12-31
-Last Recorded: wo-20261231-117bed10 — Fill sign-ins with no click
+Last Updated: 2027-01-01
+Last Recorded: wo-20270101-7092ea67 — SafeWord ready for the Edge store
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-31T21:55:46.080Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2027-01-01T01:35:33.243Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** safeword (SafeWord, infra)
 
@@ -56,6 +56,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2027-01-01 `wo-20270101-7092ea67` **SafeWord ready for the Edge store** (safeword) — [duke-of-beans/safeword-private#86](https://github.com/duke-of-beans/safeword-private/pull/86), [duke-of-beans/safeword-private#87](https://github.com/duke-of-beans/safeword-private/pull/87), [duke-of-beans/safeword-private#88](https://github.com/duke-of-beans/safeword-private/pull/88), [duke-of-beans/ops-context#671](https://github.com/duke-of-beans/ops-context/pull/671) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-31 `wo-20261231-117bed10` **Fill sign-ins with no click** (safeword) — [duke-of-beans/safeword-private#85](https://github.com/duke-of-beans/safeword-private/pull/85) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-30 `wo-20261230-ad0d5143` **SafeWord on phones: Dad's managed phone, and David's additions** (safeword) — [duke-of-beans/safeword-private#82](https://github.com/duke-of-beans/safeword-private/pull/82), [duke-of-beans/ops-context#646](https://github.com/duke-of-beans/ops-context/pull/646), [duke-of-beans/safeword-private#83](https://github.com/duke-of-beans/safeword-private/pull/83), [duke-of-beans/safeword-private#84](https://github.com/duke-of-beans/safeword-private/pull/84) · merged, checks green; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-30 `wo-20261230-8af44b24` **SafeWord: write down which keys Greg and Claude really use** (safeword) — [duke-of-beans/safeword-private#81](https://github.com/duke-of-beans/safeword-private/pull/81), [duke-of-beans/gregore-private#1778](https://github.com/duke-of-beans/gregore-private/pull/1778) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
@@ -92,5 +93,5 @@ None.
 - 2026-12-12 `wo-20261208-d2561110` **Encrypt SafeWord values at rest (P6b), before human logins move in** (safeword) — [duke-of-beans/safeword-private#31](https://github.com/duke-of-beans/safeword-private/pull/31), [duke-of-beans/safeword-private#34](https://github.com/duke-of-beans/safeword-private/pull/34) · merged, checks green
 - 2026-12-12 `wo-20261208-d3ba4d50` **Record David's pre-authorization: Greg + SafeWord run credentials automatically** (safeword) — [duke-of-beans/ops-context#405](https://github.com/duke-of-beans/ops-context/pull/405) · merged, checks green
 
-<!-- work-orders:recorded wo-20261208-d2561110 wo-20261208-d3ba4d50 wo-20261212-44ce116e wo-20261212-7d332637 wo-20261221-c91becf6 wo-20261221-d524b4a1 wo-20261221-d82903e5 wo-20261221-f3ff29f9 wo-20261223-2492d859 wo-20261223-24c372d6 wo-20261223-34c57910 wo-20261223-3d8ace81 wo-20261223-6213ad85 wo-20261223-8ec9ab29 wo-20261223-a47f9d39 wo-20261223-b6079f85 wo-20261223-d112eb8d wo-20261223-d749e20b wo-20261223-eede1c79 wo-20261223-f1ab564e wo-20261224-465a5281 wo-20261224-57f4a6a0 wo-20261224-87da5a2e wo-20261224-a4d99d16 wo-20261224-b859c3cb wo-20261224-fa93b7e0 wo-20261230-11011111 wo-20261230-2b59db57 wo-20261230-317cbad3 wo-20261230-325b1d96 wo-20261230-4b834db3 wo-20261230-8af44b24 wo-20261230-ad0d5143 wo-20261230-fcb55294 wo-20261231-117bed10 -->
+<!-- work-orders:recorded wo-20261208-d2561110 wo-20261208-d3ba4d50 wo-20261212-44ce116e wo-20261212-7d332637 wo-20261221-c91becf6 wo-20261221-d524b4a1 wo-20261221-d82903e5 wo-20261221-f3ff29f9 wo-20261223-2492d859 wo-20261223-24c372d6 wo-20261223-34c57910 wo-20261223-3d8ace81 wo-20261223-6213ad85 wo-20261223-8ec9ab29 wo-20261223-a47f9d39 wo-20261223-b6079f85 wo-20261223-d112eb8d wo-20261223-d749e20b wo-20261223-eede1c79 wo-20261223-f1ab564e wo-20261224-465a5281 wo-20261224-57f4a6a0 wo-20261224-87da5a2e wo-20261224-a4d99d16 wo-20261224-b859c3cb wo-20261224-fa93b7e0 wo-20261230-11011111 wo-20261230-2b59db57 wo-20261230-317cbad3 wo-20261230-325b1d96 wo-20261230-4b834db3 wo-20261230-8af44b24 wo-20261230-ad0d5143 wo-20261230-fcb55294 wo-20261231-117bed10 wo-20270101-7092ea67 -->
 <!-- work-orders:end -->
